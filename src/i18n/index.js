@@ -1,0 +1,39 @@
+import i18n from 'i18next'
+import { initReactI18next } from 'react-i18next'
+import LanguageDetector from 'i18next-browser-languagedetector'
+
+import en from './locales/en.json'
+import ru from './locales/ru.json'
+import tr from './locales/tr.json'
+import az from './locales/az.json'
+
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources: {
+      en: { translation: en },
+      ru: { translation: ru },
+      tr: { translation: tr },
+      az: { translation: az },
+    },
+    fallbackLng: 'en',
+    supportedLngs: ['en', 'ru', 'tr', 'az'],
+    detection: {
+      order: ['localStorage', 'navigator'],
+      caches: ['localStorage'],
+      lookupLocalStorage: 'wedding-language',
+    },
+    interpolation: {
+      escapeValue: false,
+    },
+  })
+
+const syncHtmlLang = (lng) => {
+  document.documentElement.lang = lng || 'az'
+}
+
+syncHtmlLang(i18n.resolvedLanguage)
+i18n.on('languageChanged', syncHtmlLang)
+
+export default i18n

@@ -1,0 +1,43 @@
+{
+  "languageName": "Türkçe",
+  "cover": {
+    "cordiallyInvites": "Sizi davet ediyor",
+    "openButton": "Aç"
+  },
+  "hero": {
+    "scrollHint": "Aşağı kaydırın"
+  },
+  "engagement": {
+    "title": "Nişan Töreni Bilgisi",
+    "weJoyfullyAnnounce": "Sevinçle duyuruyoruz",
+    "theEngagementOfOurChildren": "çocuklarımızın nişanını",
+    "bride": "Gelin",
+    "groom": "Damat"
+  },
+  "party": {
+    "title": "Nişan Töreni Bilgisi",
+    "willTakePlaceAt": "Nişan töreni şurada gerçekleşecek:",
+    "countdownTitle": "Geri Sayım",
+    "days": "gün",
+    "hours": "saat",
+    "minutes": "dk",
+    "seconds": "sn",
+    "addToCalendar": "Takvime Ekle"
+  },
+  "venue": {
+    "title": "Nişan Töreni Mekanı",
+    "getDirections": "Yol Tarifi"
+  },
+  "guestbook": {
+    "title": "Anı Defteri",
+    "namePlaceholder": "Adınızı girin*",
+    "wishesPlaceholder": "Dileklerinizi yazın*",
+    "attending": "Kutlamaya katılacağım",
+    "sendWishes": "Gönder",
+    "noWishesYet": "Henüz dilek yok. İlk siz olun!",
+    "requiredError": "Lütfen adınızı ve dileğinizi yazın."
+  },
+  "footer": {
+    "madeWithLove": "Sevgiyle hazırlandı"
+  }
+}

@@ -1,0 +1,28 @@
+.venue-map__name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--color-sage-700);
+  margin: 0 0 24px;
+}
+
+.venue-map__frame {
+  padding: 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.venue-map__frame iframe {
+  border-radius: 14px;
+  display: block;
+}
+
+.venue-map__link {
+  display: inline-block;
+  color: var(--color-sage-700);
+  text-decoration: underline;
+  font-size: 1rem;
+}
+
+.venue-map__link:hover {
+  color: var(--color-sage-900);
+}

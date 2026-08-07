@@ -1,0 +1,43 @@
+{
+  "languageName": "Русский",
+  "cover": {
+    "cordiallyInvites": "С любовью приглашают",
+    "openButton": "Открыть"
+  },
+  "hero": {
+    "scrollHint": "Прокрутите вниз"
+  },
+  "engagement": {
+    "title": "Информация о помолвке",
+    "weJoyfullyAnnounce": "С радостью сообщаем",
+    "theEngagementOfOurChildren": "о помолвке наших детей",
+    "bride": "Невеста",
+    "groom": "Жених"
+  },
+  "party": {
+    "title": "Информация о торжестве",
+    "willTakePlaceAt": "Торжество по случаю помолвки состоится:",
+    "countdownTitle": "Обратный отсчёт",
+    "days": "дн.",
+    "hours": "ч.",
+    "minutes": "мин",
+    "seconds": "сек",
+    "addToCalendar": "Добавить в календарь"
+  },
+  "venue": {
+    "title": "Место проведения торжества",
+    "getDirections": "Маршрут"
+  },
+  "guestbook": {
+    "title": "Книга пожеланий",
+    "namePlaceholder": "Введите ваше имя*",
+    "wishesPlaceholder": "Напишите ваши пожелания*",
+    "attending": "Я буду присутствовать на торжестве",
+    "sendWishes": "Отправить",
+    "noWishesYet": "Пока нет пожеланий. Будьте первым!",
+    "requiredError": "Пожалуйста, укажите имя и пожелание."
+  },
+  "footer": {
+    "madeWithLove": "Сделано с любовью"
+  }
+}

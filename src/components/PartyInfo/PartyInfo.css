@@ -1,0 +1,118 @@
+.party-info__text {
+  font-size: 1rem;
+  color: var(--color-sage-900);
+  margin: 0;
+}
+
+.party-info__time {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--color-sage-700);
+  margin: 8px 0 24px;
+}
+
+.party-info__date-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-sage-700);
+}
+
+.party-info__weekday {
+  font-size: 0.9rem;
+}
+
+.party-info__day {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  color: var(--color-sage-900);
+}
+
+.party-info__divider {
+  opacity: 0.4;
+}
+
+.party-info__year {
+  font-size: 1.4rem;
+  color: var(--color-sage-500);
+  margin: 4px 0 32px;
+}
+
+.countdown {
+  margin-bottom: 32px;
+}
+
+.countdown__title {
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.countdown__value {
+  font-size: 1.05rem;
+  color: var(--color-sage-900);
+  margin: 0;
+}
+
+.calendar {
+  padding: 24px 20px;
+  max-width: 340px;
+  margin: 0 auto 24px;
+}
+
+.calendar__month {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-sage-700);
+  margin: 0 0 12px;
+}
+
+.calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.calendar__grid--head {
+  border-bottom: 1px solid rgba(75, 93, 67, 0.25);
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+
+.calendar__cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  font-size: 0.85rem;
+  color: var(--color-sage-900);
+  border-radius: 50%;
+}
+
+.calendar__cell--head {
+  font-weight: 600;
+  color: var(--color-sage-500);
+  text-transform: capitalize;
+}
+
+.calendar__cell--event {
+  background: var(--color-sage-700);
+  color: var(--color-cream-100);
+  font-weight: 700;
+}
+
+.add-to-calendar {
+  border: none;
+  background: transparent;
+  color: var(--color-sage-700);
+  text-decoration: underline;
+  font-size: 1rem;
+  padding: 8px 12px;
+}
+
+.add-to-calendar:hover {
+  color: var(--color-sage-900);
+}

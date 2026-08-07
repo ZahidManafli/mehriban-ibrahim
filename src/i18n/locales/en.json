@@ -1,0 +1,43 @@
+{
+  "languageName": "English",
+  "cover": {
+    "cordiallyInvites": "Cordially Invites",
+    "openButton": "Open"
+  },
+  "hero": {
+    "scrollHint": "Scroll down"
+  },
+  "engagement": {
+    "title": "Engagement Day",
+    "weJoyfullyAnnounce": "We joyfully announce",
+    "theEngagementOfOurChildren": "the engagement of our children",
+    "bride": "Bride",
+    "groom": "Groom"
+  },
+  "party": {
+    "title": "Engagement Party Info",
+    "willTakePlaceAt": "The engagement party will take place at:",
+    "countdownTitle": "Countdown",
+    "days": "days",
+    "hours": "hours",
+    "minutes": "min",
+    "seconds": "sec",
+    "addToCalendar": "Add to Calendar"
+  },
+  "venue": {
+    "title": "Engagement Party Venue",
+    "getDirections": "Get Directions"
+  },
+  "guestbook": {
+    "title": "Guestbook",
+    "namePlaceholder": "Enter your name*",
+    "wishesPlaceholder": "Enter your wishes*",
+    "attending": "I will attend the celebration",
+    "sendWishes": "Send Wishes",
+    "noWishesYet": "No wishes yet. Be the first!",
+    "requiredError": "Please fill in your name and wishes."
+  },
+  "footer": {
+    "madeWithLove": "Made with love"
+  }
+}

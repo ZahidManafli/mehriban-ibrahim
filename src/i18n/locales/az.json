@@ -1,0 +1,43 @@
+{
+  "languageName": "Azərbaycan",
+  "cover": {
+    "cordiallyInvites": "Sizi dəvət edir",
+    "openButton": "Aç"
+  },
+  "hero": {
+    "scrollHint": "Aşağı sürüşdürün"
+  },
+  "engagement": {
+    "title": "Nişan Mərasimi Haqqında",
+    "weJoyfullyAnnounce": "Biz sevərək elan edirik",
+    "theEngagementOfOurChildren": "övladlarımızın nişanını",
+    "bride": "Gəlin",
+    "groom": "Bəy"
+  },
+  "party": {
+    "title": "Nişan Mərasimi Məlumatı",
+    "willTakePlaceAt": "Nişan mərasimi baş tutacaq:",
+    "countdownTitle": "Geri sayım",
+    "days": "gün",
+    "hours": "saat",
+    "minutes": "dəq",
+    "seconds": "san",
+    "addToCalendar": "Təqvimə əlavə et"
+  },
+  "venue": {
+    "title": "Nişan Mərasiminin Yeri",
+    "getDirections": "Yol tərifi"
+  },
+  "guestbook": {
+    "title": "Qonaq Kitabı",
+    "namePlaceholder": "Adınızı daxil edin*",
+    "wishesPlaceholder": "Arzularınızı yazın*",
+    "attending": "Mərasimdə iştirak edəcəyəm",
+    "sendWishes": "Göndər",
+    "noWishesYet": "Hələ heç bir arzu yoxdur. İlk siz olun!",
+    "requiredError": "Zəhmət olmasa adınızı və arzunuzu yazın."
+  },
+  "footer": {
+    "madeWithLove": "Sevgi ilə hazırlanıb"
+  }
+}

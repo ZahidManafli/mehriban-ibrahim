@@ -1,0 +1,98 @@
+.guestbook__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  text-align: left;
+}
+
+.guestbook__input,
+.guestbook__textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(75, 93, 67, 0.3);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 1rem;
+  color: var(--color-sage-900);
+  resize: vertical;
+}
+
+.guestbook__input:focus,
+.guestbook__textarea:focus {
+  outline: none;
+  border-color: var(--color-sage-700);
+}
+
+.guestbook__form-footer {
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.guestbook__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--color-sage-900);
+}
+
+.guestbook__submit {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
+  background: var(--color-sage-700);
+  color: var(--color-cream-100);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.guestbook__submit:hover {
+  background: var(--color-sage-900);
+}
+
+.guestbook__error {
+  margin: 0;
+  color: #a94442;
+  font-size: 0.85rem;
+}
+
+.guestbook__list {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guestbook__empty {
+  color: var(--color-sage-500);
+  font-size: 1rem;
+}
+
+.guestbook__wish {
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.guestbook__wish-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--color-sage-700);
+  margin: 0 0 4px;
+}
+
+.guestbook__wish-message {
+  margin: 0 0 6px;
+  color: var(--color-sage-900);
+}
+
+.guestbook__wish-date {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--color-sage-500);
+}
